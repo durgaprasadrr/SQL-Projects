@@ -1,0 +1,6 @@
+sale_id,product,category,quantity,price,sale_date,customer_id
+1,Headphones,Electronics,1,2999,2024-01-02,101
+2,Mouse,Electronics,2,799,2024-01-03,102
+3,Shoes,Fashion,1,1999,2024-02-10,103
+4,T-Shirt,Fashion,3,499,2024-02-12,104
+5,Keyboard,Electronics,1,1499,2024-03-05,105
